@@ -27,20 +27,20 @@ public class NameFormatter {
                 String middleName = spiltFullName[2];
                 String lastName = spiltFullName[3];
                 String suffix = spiltFullName[4];
-                return lastName+", "+prefix+" "+firstName+" "+middleName+", "+suffix;
+                return lastName+" "+prefix+" "+firstName+" "+middleName+", "+suffix;
             }
             case 4 -> {
                 String firstName = spiltFullName[0];
                 String middleName = spiltFullName[1];
                 String lastName = spiltFullName[2];
                 String suffix = spiltFullName[3];
-                return lastName+", "+firstName+" "+middleName+", "+suffix;
+                return lastName+" "+firstName+" "+middleName+", "+suffix;
             }
             case 3 ->{
                 String firstName = spiltFullName[0];
-                String lastName = spiltFullName[1];
-                String middleName = spiltFullName[2];
-                return lastName+" "+firstName+" "+middleName;
+                String middleName = spiltFullName[1];
+                String lastName = spiltFullName[2];
+                return lastName+", "+firstName+" "+middleName;
             }
             case 2->{
                 String firstName= spiltFullName[0];
